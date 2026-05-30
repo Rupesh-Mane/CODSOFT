@@ -1,0 +1,15 @@
+# Virtual environment
+codsoftenv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment / secret files
+.env
+
+# VS Code settings
+.vscode/
